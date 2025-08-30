@@ -1,0 +1,19 @@
+import React from 'react'
+
+const Loader = () => {
+  return (
+    <div className="w-full h-full fixed top-0 left-0 bg-white opacity-85 z-50">
+      <div className="flex justify-center items-center mt-[40vh]">
+        {/* <div className="fas fa-circle-notch fa-spin fa-5x text-violet-600"></div> */}
+        <div className="icon z-99 sunny">
+          <div className="sun"></div>
+          <div className="ray"></div>
+          <div className="ray"></div>
+          <div className="ray"></div>
+        </div>
+      </div>
+    </div>
+  )
+}
+
+export default Loader
